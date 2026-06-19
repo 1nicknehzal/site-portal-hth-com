@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://1nicknehzal.github.io/site-portal-hth-com/sitemap.xml
